@@ -1,0 +1,6 @@
+{
+  "name": "월 목표 매출달성 판정기",
+  "description": "월 목표 매출, 현재 달성 매출, 추가 계약 매출을 입력해 목표 달성 여부와 부족액을 판정하는 매출 달성 판정기입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
